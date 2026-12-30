@@ -1,0 +1,1 @@
+# squizy-stickers-downloads
