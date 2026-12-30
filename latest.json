@@ -1,8 +1,8 @@
 {
   "package": "com.garbini.squizystickers.release",
-  "versionCode": 3,
-  "versionName": "0.3.0",
-  "sha256": "83666a407bdc1932b11d2bcf13f8f41ca15174b03edca85d7ffc3631d150a802",
-  "size": 90856,
-  "notes": "• Atualizador integrado com verificação de integridade e assinatura.\n• Importação de links públicos do Pinterest, imagens, GIFs e vídeos.\n• Assinatura permanente: as próximas atualizações preservam a coleção."
+  "versionCode": 4,
+  "versionName": "0.3.1",
+  "sha256": "8188b6e1a9c6b9bb5a108415d96e11a9dc06f9be33da06888c00ada6dd8d0c1a",
+  "size": 102548,
+  "notes": "• Busca ampliada por MP4 e GIF na página pública do pin, além dos metadados de compartilhamento.\n• Prioriza mídia animada e informa quando encontra somente capa ou streaming incompatível.\n• Atualização preserva coleções existentes."
 }
