@@ -1,0 +1,8 @@
+{
+  "package": "com.garbini.squizystickers.release",
+  "versionCode": 3,
+  "versionName": "0.3.0",
+  "sha256": "83666a407bdc1932b11d2bcf13f8f41ca15174b03edca85d7ffc3631d150a802",
+  "size": 90856,
+  "notes": "• Atualizador integrado com verificação de integridade e assinatura.\n• Importação de links públicos do Pinterest, imagens, GIFs e vídeos.\n• Assinatura permanente: as próximas atualizações preservam a coleção."
+}
